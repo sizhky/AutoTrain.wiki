@@ -1,4 +1,4 @@
-You22:57
+
 ### install label studio
 `pip install label-studio`
 
