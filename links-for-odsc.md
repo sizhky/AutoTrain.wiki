@@ -8,7 +8,7 @@
 ### download sample images for labelling
 `wget https://tinyurl.com/odsc-cv-platform-HvZ -O HvZ.zip`
 
-### Classification notebook
+### Classification notebook (ignore the wrong title when colab opens)
 https://colab.research.google.com/github/sizhky/AutoTrain/blob/master/nbs/classification.ipynb
 
 ### Object Detection notebook
