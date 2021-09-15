@@ -16,3 +16,8 @@ https://colab.research.google.com/github/sizhky/AutoTrain/blob/master/nbs/object
 
 ### Segmentation notebook
 https://colab.research.google.com/github/sizhky/AutoTrain/blob/master/nbs/segmentation.ipynb
+
+
+### All notebooks (Read only)
+https://github.com/sizhky/AutoTrain/tree/master/nbs
+
